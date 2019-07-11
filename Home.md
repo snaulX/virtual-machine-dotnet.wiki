@@ -8,7 +8,4 @@ During the development of the language and the author of the VM ( snaulX ) expan
 Functional "empty" virtual machine is almost absent. To make it easy to add functionality developed ***frameworks*** or ***libraries to the virtual machine***. This is normal dll-files written in C # or any .NET language, using any .NET technology (! May lose cross-platform) and dll-file is the most im there for classes and their properties. 
 Frameworks are connected in the virtual machine.
 ## Future of Virtual Machine
-The virtual machine will be overwritten by the ***LLVM*** , to become native -> even more cross-platform. In this version of the .NET left. Further development of the virtual machine will always occur.  
-
-***
-If you want to more quality info on all languages -> [go to official page of WoL VM](https://wolnew.wordpress.com/wolvm/)
+The virtual machine will be overwritten by the ***LLVM*** , to become native -> even more cross-platform. In this version of the .NET left. Further development of the virtual machine will always occur.
