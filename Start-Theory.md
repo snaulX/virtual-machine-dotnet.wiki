@@ -5,12 +5,34 @@ This stack have three dictionaries:
 * Variables (their names and values to which they point)
 * Functions (their names and structures)
 
-Script is a list of expressions. **Expression - is a string who have keyword (of expression) and arguments (of expression). And this expression can be executed in accordance with this keyword.**  The script may also not have a keyword but a function.  
+Script is a list of expressions. **Expression - is a string who have keyword (of expression) and arguments (of expression). And this expression can be executed in accordance with this keyword.**  The script may also not have a keyword but a function.
+
+***
+  
 ### How release classes
 Classes need for declaring type of values and other more. Class can have:
 * Constants (enum, struct)
-* Fields (all without enum)
+* Fields (all without enum and static)
 * Methods and static methods (all without enum)
-* Constructors (default and struct but only private)
-* Destructors
-* Static fields
+* Constructors (default and struct but in struct only private)
+* Destructors (default and struct)
+* Static fields (all without enum)  
+
+Class can have types:  
+* [Struct](https://github.com/snaulX/virtual-machine-dotnet/wiki/Start-Theory#struct)
+* [Default](https://github.com/snaulX/virtual-machine-dotnet/wiki/Start-Theory#default-classes)
+* [Static](https://github.com/snaulX/virtual-machine-dotnet/wiki/Start-Theory#static-classes)
+* [Abstract](https://github.com/snaulX/virtual-machine-dotnet/wiki/Start-Theory#abstract-classes)
+* [Enum](https://github.com/snaulX/virtual-machine-dotnet/wiki/Start-Theory#enum)  
+#### Default classes
+When to value add type (default class) he get copy of all fields of type. For example:  
+`<field1 = <9:int>, field2 = <any value:string> : TestClass>`
+#### Struct
+Struct have private constructors and constants. Constants have type of this struct and they have link on just value (list of fields) or on result of one from private constructors. When to value add type (structure) he get any constant of this type. For example:  
+`<Constant1 : TestStruct>`
+#### Static classes
+Static classes it`s how default class but have only one instance. And becouse it haven`t destructors and constructors. Else it haven`t default (non-static) fields. When to value add type (static class) he get copy of all fields of type. For example:  
+`<field1 = <9:int>, field2 = <any value:string> : TestStatic>`  
+It`s like a default class.
+#### Abstract classes
+#### Enum
