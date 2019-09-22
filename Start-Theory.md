@@ -31,8 +31,11 @@ When to value add type (default class) he get copy of all fields of type. For ex
 Struct have private constructors and constants. Constants have type of this struct and they have link on just value (list of fields) or on result of one from private constructors. When to value add type (structure) he get any constant of this type. For example:  
 `<Constant1 : TestStruct>`
 #### Static classes
-Static classes it`s how default class but have only one instance. And becouse it haven`t destructors and constructors. Else it haven`t default (non-static) fields. When to value add type (static class) he get copy of all fields of type. For example:  
+Static classes its how default class but have only one instance. And becouse it havent destructors and constructors. Else it havent default (non-static) fields. When to value add type (static class) he get copy of all fields of type. For example:  
 `<field1 = <9:int>, field2 = <any value:string> : TestStatic>`  
 It`s like a default class.
 #### Abstract classes
+Abstract classes almost how default class. While differences zero.
 #### Enum
+Enumerations have only list of constants with type how parent. For example enum have parent - **int** (in default situation) and this enum will have list of contants with type **int**. When to value add type (enum) he get any constant who have in constants of his type (enum). For example:  
+`<CONSTANT : TestEnum>`
