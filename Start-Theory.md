@@ -35,7 +35,7 @@ Static classes its how default class but have only one instance. And becouse it 
 `<field1 = <9:int>, field2 = <any value:string> : TestStatic>`  
 It`s like a default class.
 #### Abstract classes
-Abstract classes almost how default class. While differences zero.
+Abstract classes almost how default class. But it haven`t constructors and destructors. Other release how in default classes.
 #### Enum
 Enumerations have only list of constants with type how parent. For example enum have parent - **int** (in default situation) and this enum will have list of contants with type **int**. When to value add type (enum) he get any constant who have in constants of his type (enum). For example:  
 `<CONSTANT : TestEnum>`
