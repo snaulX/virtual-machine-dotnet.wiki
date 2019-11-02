@@ -1,5 +1,5 @@
 ### Hello World
-**For work this code who need download framework System from https://github.com/world-of-legends/frameworks-wolvm-dotnet/releases**
+**For work this code who need download framework wolSystem from https://github.com/world-of-legends/frameworks-wolvm-dotnet/releases**
 ```
 _loads {
     wolSystem
@@ -32,6 +32,26 @@ main {
     @a.#set : <Hello :string>;
     @b.#set : <World:string>;
     print : @a, @b;
+}
+end
+```
+### Hello, name
+**For work this code who need download framework wolSystem from https://github.com/world-of-legends/frameworks-wolvm-dotnet/releases**
+```
+_loads {
+    wolSystem
+}
+stack {
+    var {
+        name = string PUBLIC set (_name: string) [
+			set : &@name , @_name ;
+		]
+		PUBLIC get [
+			return @name ;
+		]
+main {
+    @name.#set : (input) ;
+    print : <Hello :string>, @a, <\n:string> ;
 }
 end
 ```
