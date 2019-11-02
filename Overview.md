@@ -28,6 +28,8 @@ stack {
 		PUBLIC get [
 			return @b ;
 		] 
+    };
+}
 main {
     @a.#set : <Hello :string>;
     @b.#set : <World:string>;
@@ -49,6 +51,8 @@ stack {
 		PUBLIC get [
 			return @name ;
 		]
+    };
+}
 main {
     @name.#set : (input) ;
     print : <Hello :string>, @a, <\n:string> ;
