@@ -2,7 +2,7 @@
 **For work this code who need download framework System from https://github.com/world-of-legends/frameworks-wolvm-dotnet/releases**
 ```
 _loads {
-    System
+    wolSystem
 }
 main {
     print : <Hello World:string>;
@@ -12,7 +12,7 @@ end
 Hello World with variables:
 ```
 _loads {
-    System
+    wolSystem
 }
 stack {
     var {
