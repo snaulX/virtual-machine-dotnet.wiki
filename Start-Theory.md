@@ -39,3 +39,12 @@ Abstract classes almost how default class. But it haven`t constructors and destr
 #### Enum
 Enumerations have only list of constants with type how parent. For example enum have parent - **int** (in default situation) and this enum will have list of contants with type **int**. When to value add type (enum) he get any constant who have in constants of his type (enum). For example:  
 `<CONSTANT : TestEnum>`
+
+***
+
+### How release variables
+**Variables** - it is pair "name-value". And therefore the variables do not have a specific data type in the virtual machine and are represented "abstractly". The main role in this play _values_.  
+**Value** - it is the "piece" of data and have:
+* Type and all its fields, methods, etc.
+* Getter (and setter) - functions which run on vm level (vm check this functions first and only after check other methods) and need for receive value (and transmit value).  
+In common almost all actions with values occur with the types of these values.
