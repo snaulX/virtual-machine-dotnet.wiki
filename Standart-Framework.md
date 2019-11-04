@@ -8,9 +8,30 @@
 Parents ierarchy: _void_
 ### Constants
 1. **null** - `<null:void>` - just nothing - `set : &@a, <null:void> ;`
+## bool
+**bool** - is _the structure for true, false_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> bool_
+### Constants
+1. **true** - `<1:int>` - true (logic XD) - `ifelse : <true:bool>, %a;`
+2. **false** - `<0:int>` - false (logic :D) - `ifelse : <false:bool>, %a;`
 ## byte
 **byte** - is _the structure for numbers until 256_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte_
+## short
+**short** - is _the structure for integers from -32768 until 32767_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> byte -> short_
+## int
+**int** - is _the structure for integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> byte -> short -> int_
+## float
+**float** - is _the structure for real numbers from -3.4*10^38 until 3.4*10^38_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> byte -> short -> int -> float_
+## long
+**long** - is _the structure for integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> byte -> short -> int -> long_
+## double
+**double** - is _the structure for real numbers from ±5.0*10^-324 until ±1.7*10^308_ - STRUCT - PUBLIC  
+Parents ierarchy: _void -> byte -> short -> int -> float -> double_
 # Expressions
 1. **PlusExpression** - `plus` - add two numbers - `print : (plus : <1:byte>, <2:byte>);`
 2. **LoadsExpression** - `_loads` - load framework - `_loads : <wolSystem:string> ;`
