@@ -36,4 +36,9 @@ Parents ierarchy: _void -> byte -> short -> int -> float -> double_
 1. **PlusExpression** - `plus` - add two numbers - `print : (plus : <1:byte>, <2:byte>);`
 2. **LoadsExpression** - `_loads` - load framework - `_loads : <wolSystem:string> ;`
 3. **IfElseExpression** - `ifelse` - linearly finds the correct condition and if the condition is true, then the block run fulfills, otherwise the last block fulfills (if blocks > 1) - `ifelse : @cond, %if_block, %else_block ;`
-4. **WhileExpression** - `while` - run the block while condition is true - `while : @cond, %loop_block ;`
+4. **LessSignExpression** - `ls` - if first value smaller then second => return true, else => return false - `while a (ls : @i, <5:int>);`
+5. **MoreSignExpression** - `ms` - if first value bigger then second => return true, else => return false - `while a (ms : @i, <5:int>);`
+6. **InversionExpression** - `not` - if value = true return false else return true - `ifelse : (not : <true:bool>), %running_block ;`
+7. **EqualsExpression** - `equals` - if first value equals second value return true else return false - `ifelse : (equals : @a, @b), %a, %b;`
+8. **RunExpression** - `run` - run block - `run : %any_block ;`
+9. **LengthExpression** - `length` - eval length of string - `while a (ls : @i, (length : @str));`
