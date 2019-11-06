@@ -9,29 +9,42 @@ Parents ierarchy: _void_
 ### Constants
 1. **null** - `<null:void>` - just nothing - `set : &@a, <null:void> ;`
 ## bool
-**bool** - is _the structure for true, false_ - STRUCT - PUBLIC  
+**bool** - is _the structure is needed to represent true, false_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> bool_
 ### Constants
 1. **true** - `<1:int>` - true (logic XD) - `ifelse : <true:bool>, %a;`
 2. **false** - `<0:int>` - false (logic :D) - `ifelse : <false:bool>, %a;`
 ## byte
-**byte** - is _the structure for numbers until 256_ - STRUCT - PUBLIC  
+**byte** - is _the structure is needed to represent integers from 0 until 256_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte_
 ## short
-**short** - is _the structure for integers from -32768 until 32767_ - STRUCT - PUBLIC  
+**short** - is _the structure is needed to represent integers from -32768 until 32767_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte -> short_
 ## int
-**int** - is _the structure for integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
+**int** - is _the structure is needed to represent integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte -> short -> int_
 ## float
-**float** - is _the structure for real numbers from -3.4*10^38 until 3.4*10^38_ - STRUCT - PUBLIC  
+**float** - is _the structure is needed to represent real numbers from -3.4*10^38 until 3.4*10^38_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte -> short -> int -> float_
 ## long
-**long** - is _the structure for integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
+**long** - is _the structure is needed to represent integers from -2147483648 until 2147483647_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte -> short -> int -> long_
 ## double
-**double** - is _the structure for real numbers from ±5.0*10^-324 until ±1.7*10^308_ - STRUCT - PUBLIC  
+**double** - is _the structure is needed to represent real numbers from ±5.0*10^-324 until ±1.7*10^308_ - STRUCT - PUBLIC  
 Parents ierarchy: _void -> byte -> short -> int -> float -> double_
+## char
+**char** - is _the structure is needed to represent_ - STRUCT - PUBLIC
+Parents ierarchy: _void -> char_
+## string
+**string** - is the class to represent _strings (lists of characters)_ - DEFAULT - PUBLIC
+Parents ierarchy (until 0.8.2 version): _void -> string_
+Parents ierarchy (0.8.2 and after): _void -> Collection -> string_
+## Block
+**Block** - is the class is needed to represent _block of expressions_ - DEFAULT - PUBLIC
+Parents ierarchy: _void -> Block_
+## Func
+**Func** - is the class is needed to represent _functions_ - DEFAULT - PUBLIC
+Parents ierarchy: _void -> Block_
 # Expressions
 1. **PlusExpression** - `plus` - add two numbers - `print : (plus : <1:byte>, <2:byte>);`
 2. **LoadsExpression** - `_loads` - load framework - `_loads : <wolSystem:string> ;`
@@ -42,3 +55,10 @@ Parents ierarchy: _void -> byte -> short -> int -> float -> double_
 7. **EqualsExpression** - `equals` - if first value equals second value return true else return false - `ifelse : (equals : @a, @b), %a, %b;`
 8. **RunExpression** - `run` - run block - `run : %any_block ;`
 9. **LengthExpression** - `length` - eval length of string - `while a (ls : @i, (length : @str));`
+10. **AndExpression** - `and`
+11. **OrExpression** - `or`
+12. **MinusExpression** - `minus`
+13. **MultiplyExpression** - `multiply`
+14. **DivExpression** - `div`
+15. **ModExpression** - `mod`
+16. **SetExpression** - `set` - set value in second argument to value by link in first argument - `set : &@a, <0:int> ;`
